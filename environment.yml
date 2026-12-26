@@ -1,0 +1,11 @@
+name: jarvis-public
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - ffmpeg
+  - openssl
+  - pip:
+      - PyChromecast==14.0.9
+      - androidtvremote2==0.3.3

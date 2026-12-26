@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+*.pem
+*.key
+*.csr
+*.cer
+*.log
+sessions.json
+reports/
+.jarvis-smart-home/
